@@ -1,0 +1,6 @@
+[
+  { "name": "1-sheet.jpg", "query": "?shot=cover&seed=11" },
+  { "name": "2-takeout.jpg", "query": "?shot=takeout&seed=23" },
+  { "name": "3-endcard.jpg", "query": "?shot=endcard&seed=31" },
+  { "name": "4-champion.jpg", "query": "?shot=champion&seed=47" }
+]
